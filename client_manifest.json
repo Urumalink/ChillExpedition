@@ -1,8 +1,8 @@
 {
   "name": "Chill Expedition",
-  "launcher_version": "1.4.0",
-  "launcher_url": "https://urumalink.github.io/ChillExpedition/ChillExpedition.exe?v=1.4.0",
-  "launcher_sha256": "2f3246949264d2005b747b38b50747214e6b7dfae477aeece8b8308edcd2df83",
+  "launcher_version": "1.6.0",
+  "launcher_url": "https://urumalink.github.io/ChillExpedition/ChillExpedition.exe?v=1.6.0",
+  "launcher_sha256": "a15e28ec295fa7483db56a4541b0d9570559661bc38250384204997851073cd8",
   "minecraft": "1.20.1",
   "forge": "47.3.39",
   "forge_full": "1.20.1-47.3.39",
