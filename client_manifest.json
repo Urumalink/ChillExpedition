@@ -800,6 +800,16 @@
       "sha512": "13ef9d5bfea1895118eec45aa3071e2d79408241f29990624f67e157d4c525391753b0a1539ff3359dad79a6e5ab5e0b84fffbe528bdefcaaefd579ec794d9c9",
       "size": 341451,
       "side": "server_only"
+    },
+    {
+      "slug": "xaeros-minimap-world-map-waystones-compatibility-forge",
+      "title": "Xaero's Minimap & World Map - Waystones Compatibility",
+      "version_number": "1.1",
+      "filename": "xaeros_waystones_compatibility-1.1 - 1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/7mLhyqIY/versions/NujdXicM/xaeros_waystones_compatibility-1.1%20-%201.20.1.jar",
+      "sha512": "b9df76f1b55cfc5b3f8b1526007366e9165db93529dd3e79404941d31c133c7955594651a00d8ca1220a3731e1feda875badd5de5fe1916de84094de9d39c72b",
+      "size": 325969,
+      "side": "both"
     }
   ],
   "packs": [
